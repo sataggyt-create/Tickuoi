@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جدول اختبار شهر نوفمبر 2027/2026 - الصف الثاني الإعدادي</title>
+    <!-- خط Cairo العربي الأنيق -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- مكتبات تحويل الجدول إلى صورة PNG وملف PDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <style>
+        /* متغيرات الثيم الافتراضي (السماوي الكلاسيكي - فاتح) */
+        :root {
+            --page-bg: #f1f5f9;
+            --card-bg: #ffffff;
+            --text-main: #0f172a;
+            --text-sub: #64748b;
+            --header-bg: #0f172a;
+            --header-text: #ffffff;
+            --badge-bg: #f0f9ff;
+            --badge-border: #bae6fd;
+            --badge-text: #0284c7;
+            --day-col-bg: #f8fafc;
+            --row-alt-bg: #f8fafc;
+            --row-normal-bg: #ffffff;
+            --cell-border: #e2e8f0;
+            --outer-border: #cbd5e1;
+            --designer-bg: #ffffff;
+            --designer-border: #e2e8f0;
+            --accent-glow: rgba(2, 132, 199, 0.14);
+        }
+
+        /* الوضع الداكن */
+        body.dark-mode {
+            --page-bg: #030712;
+            --card-bg: #0f172a;
+            --text-main: #f8fafc;
+            --text-sub: #94a3b8;
+            --day-col-bg: #1e293b;
+            --row-alt-bg: #131c31;
+            --row-normal-bg: #0f172a;
+            --cell-border: #1e293b;
+            --outer-border: #334155;
+            --designer-bg: #1e293b;
+            --designer-border: #334155;
+        }
+
+        /* الثيمات الإضافية (ألوان موحدة نقية بدون تدرج) */
+        body[data-theme="sky"] {
+            --header-bg: #0f172a;
+            --badge-bg: #f0f9ff;
+            --badge-border: #7dd3fc;
+            --badge-text: #0284c7;
+            --accent-glow: rgba(2, 132, 199, 0.14);
+        }
+        body.dark-mode[data-theme="sky"] {
+            --header-bg: #0c4a6e;
+            --badge-bg: rgba(2, 132, 199, 0.2);
+            --badge-border: #0369a1;
+            --badge-text: #38bdf8;
+        }
+
+        body[data-theme="royal"] {
+            --header-bg: #1e1b4b;
+            --badge-bg: #fefce8;
+            --badge-border: #fde047;
+            --badge-text: #a16207;
+            --accent-glow: rgba(234, 179, 8, 0.16);
+        }
+        body.dark-mode[data-theme="royal"] {
+            --header-bg: #312e81;
+            --badge-bg: rgba(234, 179, 8, 0.18);
+            --badge-border: #ca8a04;
+            --badge-text: #facc15;
+        }
+
+        body[data-theme="emerald"] {
+            --header-bg: #064e3b;
+            --badge-bg: #ecfdf5;
+            --badge-border: #6ee7b7;
+            --badge-text: #047857;
+            --accent-glow: rgba(16, 185, 129, 0.15);
+        }
+        body.dark-mode[data-theme="emerald"] {
+            --header-bg: #065f46;
+            --badge-bg: rgba(16, 185, 129, 0.2);
+            --badge-border: #059669;
+            --badge-text: #34d399;
+        }
+
+        body[data-theme="purple"] {
+            --header-bg: #4c1d95;
+            --badge-bg: #f5f3ff;
+            --badge-border: #c4b5fd;
+            --badge-text: #6d28d9;
+            --accent-glow: rgba(139, 92, 246, 0.15);
+        }
+        body.dark-mode[data-theme="purple"] {
+            --header-bg: #5b21b6;
+            --badge-bg: rgba(139, 92, 246, 0.2);
+            --badge-border: #7c3aed;
+            --badge-text: #c4b5fd;
+        }
+
+        body[data-theme="sunset"] {
+            --header-bg: #7c2d12;
+            --badge-bg: #fff7ed;
+            --badge-border: #fdba74;
+            --badge-text: #c2410c;
+            --accent-glow: rgba(249, 115, 22, 0.15);
+        }
+        body.dark-mode[data-theme="sunset"] {
+            --header-bg: #9a3412;
+            --badge-bg: rgba(249, 115, 22, 0.2);
+            --badge-border: #ea580c;
+            --badge-text: #fdba74;
+        }
+
+        /* ضبط الخط ومنع تقطع الحروف العربية نهائياً */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif !important;
+            letter-spacing: 0px !important;
+            font-feature-settings: "liga" 1, "calt" 1;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            background-color: var(--page-bg);
+            color: var(--text-main);
+            min-height: 100vh;
+            padding: 20px 14px 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: background-color 0.25s ease, color 0.25s ease;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        /* لوحة التحكم العلوية */
+        .control-panel {
+            width: 100%;
+            max-width: 1080px;
+            background-color: var(--card-bg);
+            border: 1px solid var(--outer-border);
+            border-radius: 18px;
+            padding: 16px 20px;
+            margin-bottom: 18px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .control-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .control-group {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .group-label {
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--text-sub);
+            margin-left: 4px;
+        }
+
+        .ctrl-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 7px 14px;
+            border-radius: 10px;
+            border: 1px solid var(--outer-border);
+            background-color: var(--day-col-bg);
+            color: var(--text-main);
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .ctrl-btn:hover {
+            transform: translateY(-1px);
+            border-color: #94a3b8;
+        }
+
+        .ctrl-btn.active {
+            background-color: #0284c7;
+            color: #ffffff;
+            border-color: #0284c7;
+        }
+
+        .ctrl-btn.day-active {
+            background-color: #eab308;
+            color: #1e293b;
+            border-color: #ca8a04;
+            font-weight: 800;
+        }
+
+        /* أزرار الثيمات الدائرية */
+        .theme-dot {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            border: 2px solid var(--outer-border);
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .theme-dot:hover {
+            transform: scale(1.12);
+        }
+
+        .theme-dot.active {
+            transform: scale(1.15);
+            box-shadow: 0 0 0 3px var(--card-bg), 0 0 0 5px #0284c7;
+        }
+
+        /* أزرار التحميل */
+        .btn-png {
+            background-color: #0284c7;
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            font-weight: 800;
+        }
+
+        .btn-pdf {
+            background-color: #e11d48;
+            color: #ffffff;
+            border: none;
+            padding: 9px 18px;
+            font-weight: 800;
+        }
+
+        /* حاوية الجدول القابلة للتمرير على الشاشات الصغيرة */
+        .scroll-wrapper {
+            width: 100%;
+            max-width: 1080px;
+            overflow-x: auto;
+            border-radius: 26px;
+            box-shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
+        }
+
+        /* بطاقة الجدول الرئيسية التي يتم تصديرها */
+        #capture-area {
+            width: 1080px;
+            min-width: 1080px;
+            background-color: var(--card-bg);
+            border: 1.5px solid var(--outer-border);
+            border-radius: 26px;
+            padding: 32px 34px 26px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* شريط علوي موحد اللون */
+        .top-accent-ribbon {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 7px;
+            background-color: var(--header-bg);
+        }
+
+        /* الترويسة العليا */
+        .header-grid {
+            display: grid;
+            grid-template-columns: 265px 1fr 245px;
+            align-items: center;
+            margin-bottom: 24px;
+            margin-top: 6px;
+            gap: 12px;
+        }
+
+        /* شارة الجانب الأيمن (محافظة بورسعيد / مديرية التربية والتعليم) */
+        .term-pill {
+            display: inline-block;
+            background-color: var(--day-col-bg);
+            border: 1.5px solid var(--outer-border);
+            border-right: 4px solid var(--header-bg);
+            border-radius: 14px;
+            padding: 9px 16px;
+            justify-self: start;
+            text-align: right;
+        }
+
+        .term-pill-top {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--text-sub);
+            line-height: 1.4;
+        }
+
+        .term-pill-main {
+            font-size: 13.5px;
+            font-weight: 900;
+            color: var(--text-main);
+            line-height: 1.4;
+        }
+
+        .header-center-box {
+            display: block;
+            text-align: center;
+        }
+
+        .school-title-row {
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .school-title {
+            display: inline-block;
+            font-size: 24px;
+            font-weight: 900;
+            color: var(--text-main);
+            line-height: 1.35;
+            margin: 0;
+        }
+
+        .class-badge-row {
+            display: block;
+        }
+
+        .class-badge {
+            display: inline-block;
+            background-color: var(--badge-bg);
+            border: 1.5px solid var(--badge-border);
+            color: var(--badge-text);
+            font-weight: 800;
+            font-size: 15px;
+            padding: 5px 34px;
+            border-radius: 9999px;
+            line-height: 1.4;
+            box-shadow: 0 4px 12px var(--accent-glow);
+        }
+
+        /* بطاقة المصمم في أقصى اليسار */
+        .designer-card {
+            display: inline-block;
+            background-color: var(--designer-bg);
+            border: 1.5px solid var(--designer-border);
+            border-radius: 9999px;
+            padding: 6px 16px 6px 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+            justify-self: end;
+            white-space: nowrap;
+        }
+
+        .designer-card-cell {
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        /* تنسيق الجدول الفاخر */
+        .table-box {
+            border-radius: 18px;
+            overflow: hidden;
+            border: 1.5px solid var(--outer-border);
+            box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+        }
+
+        table.timetable {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+            text-align: center;
+        }
+
+        table.timetable thead th {
+            background-color: var(--header-bg);
+            color: var(--header-text);
+            font-size: 16px;
+            font-weight: 800;
+            padding: 15px 10px;
+            border-left: 1px solid rgba(255, 255, 255, 0.14);
+            transition: background-color 0.25s ease;
+        }
+
+        table.timetable thead th:last-child {
+            border-left: none;
+        }
+
+        table.timetable tbody td {
+            padding: 12px 12px;
+            height: 64px;
+            border-bottom: 1.5px solid var(--cell-border);
+            border-left: 1.5px solid var(--cell-border);
+            vertical-align: middle;
+            transition: background-color 0.2s ease;
+            position: relative;
+        }
+
+        /* خط فاصل بارز بين كل يوم والذي يليه */
+        table.timetable tbody tr.day-block-start td {
+            border-top: 2px solid var(--outer-border);
+        }
+        table.timetable tbody tr:first-child td {
+            border-top: none;
+        }
+
+        table.timetable tbody td:last-child {
+            border-left: none;
+        }
+
+        table.timetable tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* ألوان الصفوف الافتراضية */
+        table.timetable tbody tr.row-odd td {
+            background-color: var(--row-normal-bg);
+        }
+
+        table.timetable tbody tr.row-even td {
+            background-color: var(--row-alt-bg);
+        }
+
+        /* عمود اليوم والتاريخ */
+        table.timetable tbody td.day-cell {
+            background-color: var(--day-col-bg) !important;
+            border-left: 2px solid var(--outer-border);
+            padding: 10px 14px;
+        }
+
+        .day-card-inner {
+            display: block;
+            background-color: var(--card-bg);
+            border: 1.5px solid var(--outer-border);
+            border-radius: 14px;
+            padding: 9px 12px;
+            margin: 0 auto;
+            width: 88%;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+
+        .day-order-badge {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 800;
+            color: var(--badge-text);
+            background-color: var(--badge-bg);
+            border: 1px solid var(--badge-border);
+            padding: 1px 12px;
+            border-radius: 9999px;
+            margin-bottom: 4px;
+            line-height: 1.4;
+        }
+
+        .day-name {
+            display: block;
+            font-size: 18px;
+            font-weight: 900;
+            color: var(--text-main);
+            line-height: 1.35;
+            margin-bottom: 5px;
+        }
+
+        .day-date {
+            display: inline-block;
+            font-size: 13.5px;
+            font-weight: 800;
+            color: var(--badge-text);
+            background-color: var(--badge-bg);
+            border: 1px solid var(--badge-border);
+            padding: 2px 14px;
+            border-radius: 9999px;
+            line-height: 1.4;
+            direction: ltr;
+        }
+
+        /* تمييز اليوم المحدد باللون الأصفر الشفاف */
+        table.timetable tbody tr.highlighted-day td {
+            background-color: rgba(250, 204, 21, 0.24) !important;
+        }
+
+        table.timetable tbody tr.highlighted-day td.day-cell {
+            background-color: rgba(250, 204, 21, 0.36) !important;
+        }
+
+        table.timetable tbody tr.highlighted-day .day-card-inner {
+            background-color: #fef08a;
+            border-color: #eab308;
+        }
+
+        table.timetable tbody tr.highlighted-day .day-name {
+            color: #713f12;
+        }
+
+        table.timetable tbody tr.highlighted-day .day-date {
+            background-color: #fde047;
+            border-color: #ca8a04;
+            color: #713f12;
+        }
+
+        body.dark-mode table.timetable tbody tr.highlighted-day td {
+            background-color: rgba(250, 204, 21, 0.16) !important;
+        }
+
+        body.dark-mode table.timetable tbody tr.highlighted-day td.day-cell {
+            background-color: rgba(250, 204, 21, 0.26) !important;
+        }
+
+        body.dark-mode table.timetable tbody tr.highlighted-day .day-card-inner {
+            background-color: rgba(234, 179, 8, 0.32);
+            border-color: #facc15;
+        }
+
+        body.dark-mode table.timetable tbody tr.highlighted-day .day-name,
+        body.dark-mode table.timetable tbody tr.highlighted-day .day-date {
+            color: #fef9c3;
+        }
+
+        /* شريط جانبي ملون لكل مادة */
+        td[data-subj]::before {
+            content: "";
+            position: absolute;
+            top: 10px;
+            bottom: 10px;
+            right: 0;
+            width: 4px;
+            border-radius: 4px 0 0 4px;
+            opacity: 0.85;
+        }
+        td[data-subj="arabic"]::before { background-color: #10b981; }
+        td[data-subj="english"]::before { background-color: #8b5cf6; }
+        td[data-subj="math"]::before { background-color: #3b82f6; }
+        td[data-subj="science"]::before { background-color: #06b6d4; }
+        td[data-subj="social"]::before { background-color: #f59e0b; }
+        td[data-subj="religion"]::before { background-color: #14b8a6; }
+        td[data-subj="computer"]::before { background-color: #0ea5e9; }
+        td[data-subj="art"]::before { background-color: #f43f5e; }
+
+        /* ألوان المواد عند تفعيل خيار "تلوين المواد" */
+        body.subject-colors-on tr:not(.highlighted-day) td[data-subj="arabic"] {
+            background-color: rgba(16, 185, 129, 0.11) !important;
+        }
+        body.subject-colors-on tr:not(.highlighted-day) td[data-subj="english"] {
+            background-color: rgba(139, 92, 246, 0.11) !important;
+        }
+        body.subject-colors-on tr:not(.highlighted-day) td[data-subj="math"] {
+            background-color: rgba(59, 130, 246, 0.11) !important;
+        }
+        body.subject-colors-on tr:not(.highlighted-day) td[data-subj="science"] {
+            background-color: rgba(6, 182, 212, 0.11) !important;
+        }
+        body.subject-colors-on tr:not(.highlighted-day) td[data-subj="social"] {
+            background-color: rgba(245, 158, 11, 0.12) !important;
+        }
+        body.subject-colors-on tr:not(.highlighted-day) td[data-subj="religion"] {
+            background-color: rgba(20, 184, 166, 0.11) !important;
+        }
+        body.subject-colors-on tr:not(.highlighted-day) td[data-subj="computer"] {
+            background-color: rgba(14, 165, 233, 0.11) !important;
+        }
+        body.subject-colors-on tr:not(.highlighted-day) td[data-subj="art"] {
+            background-color: rgba(244, 63, 94, 0.10) !important;
+        }
+
+        /* شارة التوقيت مع رقم الحصة (inline-table لضمان الظهور الكامل في التصدير) */
+        .period-pill {
+            display: inline-table;
+            border-collapse: collapse;
+            padding: 6px 18px;
+        /* شارة التوقيت مع رقم الحصة (inline-block مبسط لضمان ظهور النص 100% في html2canvas) */
+        .period-pill {
+            display: inline-block;
+            padding: 6px 18px;
+            border-radius: 9999px;
+            font-size: 14.5px;
+            font-weight: 800;
+            background-color: var(--day-col-bg);
+            border: 1.5px solid var(--outer-border);
+            color: var(--text-main);
+            margin: 0 auto;
+            white-space: nowrap;
+        }
+
+        .period-num-circle {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            line-height: 24px;
+            border-radius: 50%;
+            font-size: 13px;
+            font-weight: 900;
+            text-align: center;
+            color: #ffffff;
+            vertical-align: middle;
+            margin-left: 8px;
+        }
+
+        .period-label-cell {
+            display: inline;
+            vertical-align: middle;
+            line-height: 1.4;
+            color: inherit;
+        }
+
+        .period-pill.p-fourth {
+            background-color: #f0f9ff;
+            border-color: #bae6fd;
+            color: #0369a1;
+        }
+        .period-pill.p-fourth .period-num-circle {
+            background-color: #0284c7;
+        }
+
+        .period-pill.p-sixth {
+            background-color: #fefce8;
+            border-color: #fde047;
+            color: #a16207;
+        }
+        .period-pill.p-sixth .period-num-circle {
+            background-color: #d97706;
+        }
+
+        body.dark-mode .period-pill.p-fourth {
+            background-color: rgba(2, 132, 199, 0.18);
+            border-color: #0369a1;
+            color: #38bdf8;
+        }
+
+        body.dark-mode .period-pill.p-sixth {
+            background-color: rgba(234, 179, 8, 0.18);
+            border-color: #ca8a04;
+            color: #facc15;
+        }
+
+        /* تنسيق اسم المادة والأيقونة بجانب بعضها بمسافة صغيرة وآمنة للتصدير */
+        .subject-line {
+            display: inline-block;
+            margin: 0 auto;
+            background-color: var(--card-bg);
+            border: 1px solid var(--cell-border);
+            padding: 6px 18px;
+            border-radius: 12px;
+            white-space: nowrap;
+        }
+
+        .subj-icon-badge {
+            display: inline-block;
+            width: 28px;
+            height: 28px;
+            line-height: 26px;
+            text-align: center;
+            border-radius: 8px;
+            background-color: var(--day-col-bg);
+            border: 1px solid var(--outer-border);
+            vertical-align: middle;
+            margin-left: 8px;
+        }
+
+        .subj-icon {
+            display: inline-block;
+            width: 16px !important;
+            height: 16px !important;
+            vertical-align: middle;
+        }
+
+        .subj-title {
+            display: inline;
+            vertical-align: middle;
+            font-weight: 800;
+            font-size: 16px;
+            color: var(--text-main);
+            line-height: 1.4;
+        }
+
+        /* التذييل السفلي الأنيق داخل البطاقة */
+        .table-footer-bar {
+            margin-top: 16px;
+            padding-top: 12px;
+            border-top: 1px dashed var(--outer-border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--text-sub);
+        }
+
+        .legend-dots {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .legend-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .legend-dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .status-toast {
+            margin-top: 12px;
+            font-size: 13.5px;
+            font-weight: 700;
+            color: #0284c7;
+            min-height: 22px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body data-theme="sky">
+
+    <!-- شريط التحكم والمميزات -->
+    <div class="control-panel">
+        <!-- الصف الأول: تحديد اليوم + تلوين المواد + الوضع الداكن والفاتح -->
+        <div class="control-row">
+            <div class="control-group">
+                <span class="group-label">تحديد اليوم:</span>
+                <button class="ctrl-btn day-btn" data-day="none" onclick="setHighlightedDay('none')">بدون تحديد</button>
+                <button class="ctrl-btn day-btn" data-day="0" onclick="setHighlightedDay('0')">الإثنين (11/30)</button>
+                <button class="ctrl-btn day-btn" data-day="1" onclick="setHighlightedDay('1')">الثلاثاء (12/1)</button>
+                <button class="ctrl-btn day-btn" data-day="2" onclick="setHighlightedDay('2')">الأربعاء (12/2)</button>
+                <button class="ctrl-btn day-btn" data-day="3" onclick="setHighlightedDay('3')">الخميس (12/3)</button>
+            </div>
+
+            <div class="control-group">
+                <button id="toggle-colors-btn" class="ctrl-btn" onclick="toggleSubjectColors()">
+                    <span>🎨 ألوان المواد:</span>
+                    <span id="colors-status">مُطفأة</span>
+                </button>
+                <button id="toggle-dark-btn" class="ctrl-btn" onclick="toggleDarkMode()">
+                    <span id="dark-icon">🌙</span>
+                    <span id="dark-label">الوضع الداكن</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- الصف الثاني: الثيمات اللونية + أزرار التحميل -->
+        <div class="control-row">
+            <div class="control-group">
+                <span class="group-label">الثيمات:</span>
+                <button class="theme-dot active" data-theme-val="sky" style="background-color: #0f172a;" title="كلاسيكي سماوي" onclick="setTheme('sky')"></button>
+                <button class="theme-dot" data-theme-val="royal" style="background-color: #1e1b4b;" title="ملكي كحلي" onclick="setTheme('royal')"></button>
+                <button class="theme-dot" data-theme-val="emerald" style="background-color: #064e3b;" title="زمردي هادئ" onclick="setTheme('emerald')"></button>
+                <button class="theme-dot" data-theme-val="purple" style="background-color: #4c1d95;" title="بنفسجي عصري" onclick="setTheme('purple')"></button>
+                <button class="theme-dot" data-theme-val="sunset" style="background-color: #7c2d12;" title="غروب دافئ" onclick="setTheme('sunset')"></button>
+            </div>
+
+            <div class="control-group">
+                <button class="ctrl-btn btn-png" onclick="exportAsPNG()">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                        <polyline points="7 10 12 15 17 10"/>
+                        <line x1="12" y1="15" x2="12" y2="3"/>
+                    </svg>
+                    تحميل صورة PNG
+                </button>
+                <button class="ctrl-btn btn-pdf" onclick="exportAsPDF()">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                        <polyline points="14 2 14 8 20 8"/>
+                        <line x1="16" y1="13" x2="8" y2="13"/>
+                        <line x1="16" y1="17" x2="8" y2="17"/>
+                    </svg>
+                    تحميل ملف PDF
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- حاوية الجدول -->
+    <div class="scroll-wrapper">
+        <div id="capture-area">
+            <div class="top-accent-ribbon"></div>
+
+            <!-- الترويسة -->
+            <div class="header-grid">
+                <!-- شارة المديرية اليمينية -->
+                <div class="term-pill">
+                    <div class="term-pill-top">محافظة بورسعيد • مديرية التربية والتعليم</div>
+                    <div class="term-pill-main">إدارة التعليم الإعدادي</div>
+                </div>
+
+                <div class="header-center-box">
+                    <div class="school-title-row">
+                        <h1 class="school-title">جدول (اختبار شهر نوفمبر) للعام الدراسي 2027/2026</h1>
+                    </div>
+                    <div class="class-badge-row">
+                        <div class="class-badge">الصف الثاني الإعدادي</div>
+                    </div>
+                </div>
+
+                <!-- بطاقة المصمم -->
+                <div class="designer-card">
+                    <div class="designer-card-cell" style="text-align: left; padding-left: 10px;">
+                        <div style="font-size: 10.5px; color: var(--text-sub); font-weight: 700; line-height: 1.3;">تصميم وتطوير</div>
+                        <div style="font-size: 13.5px; color: var(--text-main); font-weight: 900; line-height: 1.4;">عبدالرحمن التابعي</div>
+                    </div>
+                    <div class="designer-card-cell" id="avatar-wrapper">
+                        <img id="designer-avatar"
+                             src="https://cdn.discordapp.com/attachments/1517636067283570762/1572623983843606628/rn_image_picker_lib_temp_c08cb30e-540e-44e2-9702-a033c6377d3a.jpg?ex=6aff0bb7&is=6afdba37&hm=aa955bc75dce3fa8f1a7507c9878452b7a8259229773bd101adb30bd1bee5a93&"
+                             alt="عبدالرحمن التابعي"
+                             crossorigin="anonymous"
+                             style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover; border: 2px solid #38bdf8; display: block;"
+                             onerror="renderFallbackAvatar()">
+                    </div>
+                </div>
+            </div>
+
+            <!-- جدول الاختبارات -->
+            <div class="table-box">
+                <table class="timetable">
+                    <thead>
+                        <tr>
+                            <th style="width: 30%;">اليوم والتاريخ</th>
+                            <th style="width: 28%;">التوقيت</th>
+                            <th style="width: 42%;">المادة</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- الإثنين 2026/11/30 -->
+                        <tr class="row-odd day-block-start" data-day-row="0">
+                            <td class="day-cell" rowspan="2">
+                                <div class="day-card-inner">
+                                    <span class="day-order-badge">اليوم الثاني</span>
+                                    <span class="day-name">الإثنين</span>
+                                    <span class="day-date">2026/11/30</span>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="period-pill p-fourth">
+                                    <span class="period-num-circle">4</span><span class="period-label-cell">الحصة الرابعة</span>
+                                </div>
+                            </td>
+                            <td data-subj="art">
+                                <div class="subject-line">
+                                    <span class="subj-icon-badge">
+                                        <svg class="subj-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e11d48" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="13.5" cy="6.5" r=".5" fill="#e11d48"/><circle cx="17.5" cy="10.5" r=".5" fill="#e11d48"/><circle cx="8.5" cy="7.5" r=".5" fill="#e11d48"/><circle cx="6.5" cy="12.5" r=".5" fill="#e11d48"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/>
+                                        </svg>
+                                    </span><span class="subj-title">التربية الفنية</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="row-even" data-day-row="0">
+                            <td>
+                                <div class="period-pill p-sixth">
+                                    <span class="period-num-circle">6</span><span class="period-label-cell">الحصة السادسة</span>
+                                </div>
+                            </td>
+                            <td data-subj="science">
+                                <div class="subject-line">
+                                    <span class="subj-icon-badge">
+                                        <svg class="subj-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0891b2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M10 2v7.31"/><path d="M14 9.3V1.99"/><path d="M8.5 2h7"/><path d="M14 9.3a6.5 6.5 0 1 1-4 0"/><path d="M5.52 16h12.96"/>
+                                        </svg>
+                                    </span><span class="subj-title">العلوم</span>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <!-- الثلاثاء 2026/12/1 -->
+                        <tr class="row-odd day-block-start" data-day-row="1">
+                            <td class="day-cell" rowspan="2">
+                                <div class="day-card-inner">
+                                    <span class="day-order-badge">اليوم الثالث</span>
+                                    <span class="day-name">الثلاثاء</span>
+                                    <span class="day-date">2026/12/1</span>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="period-pill p-fourth">
+                                    <span class="period-num-circle">4</span><span class="period-label-cell">الحصة الرابعة</span>
+                                </div>
+                            </td>
+                            <td data-subj="computer">
+                                <div class="subject-line">
+                                    <span class="subj-icon-badge">
+                                        <svg class="subj-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+                                        </svg>
+                                    </span><span class="subj-title">الحاسب الآلي</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="row-even" data-day-row="1">
+                            <td>
+                                <div class="period-pill p-sixth">
+                                    <span class="period-num-circle">6</span><span class="period-label-cell">الحصة السادسة</span>
+                                </div>
+                            </td>
+                            <td data-subj="math">
+                                <div class="subject-line">
+                                    <span class="subj-icon-badge">
+                                        <svg class="subj-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                            <rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="8.01" y2="10"/><line x1="12" y1="10" x2="12.01" y2="10"/><line x1="16" y1="10" x2="16.01" y2="10"/><line x1="8" y1="14" x2="8.01" y2="14"/><line x1="12" y1="14" x2="12.01" y2="14"/><line x1="16" y1="14" x2="16.01" y2="14"/><line x1="8" y1="18" x2="8.01" y2="18"/><line x1="12" y1="18" x2="16" y2="18"/>
+                                        </svg>
+                                    </span><span class="subj-title">الرياضيات</span>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <!-- الأربعاء 2026/12/2 -->
+                        <tr class="row-odd day-block-start" data-day-row="2">
+                            <td class="day-cell" rowspan="2">
+                                <div class="day-card-inner">
+                                    <span class="day-order-badge">اليوم الرابع</span>
+                                    <span class="day-name">الأربعاء</span>
+                                    <span class="day-date">2026/12/2</span>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="period-pill p-fourth">
+                                    <span class="period-num-circle">4</span><span class="period-label-cell">الحصة الرابعة</span>
+                                </div>
+                            </td>
+                            <td data-subj="english">
+                                <div class="subject-line">
+                                    <span class="subj-icon-badge">
+                                        <svg class="subj-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="12" cy="12" r="10"/><path d="M9.5 15L12 8l2.5 7"/><path d="M10.2 13h3.6"/>
+                                        </svg>
+                                    </span><span class="subj-title">اللغة الإنجليزية</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="row-even" data-day-row="2">
+                            <td>
+                                <div class="period-pill p-sixth">
+                                    <span class="period-num-circle">6</span><span class="period-label-cell">الحصة السادسة</span>
+                                </div>
+                            </td>
+                            <td data-subj="social">
+                                <div class="subject-line">
+                                    <span class="subj-icon-badge">
+                                        <svg class="subj-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                                        </svg>
+                                    </span><span class="subj-title">الدراسات الاجتماعية</span>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <!-- الخميس 2026/12/3 -->
+                        <tr class="row-odd day-block-start" data-day-row="3">
+                            <td class="day-cell" rowspan="2">
+                                <div class="day-card-inner">
+                                    <span class="day-order-badge">اليوم الخامس</span>
+                                    <span class="day-name">الخميس</span>
+                                    <span class="day-date">2026/12/3</span>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="period-pill p-fourth">
+                                    <span class="period-num-circle">4</span><span class="period-label-cell">الحصة الرابعة</span>
+                                </div>
+                            </td>
+                            <td data-subj="religion">
+                                <div class="subject-line">
+                                    <span class="subj-icon-badge">
+                                        <svg class="subj-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0d9488" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/><path d="M19 3v4"/><path d="M21 5h-4"/>
+                                        </svg>
+                                    </span><span class="subj-title">التربية الدينية</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr class="row-even" data-day-row="3">
+                            <td>
+                                <div class="period-pill p-sixth">
+                                    <span class="period-num-circle">6</span><span class="period-label-cell">الحصة السادسة</span>
+                                </div>
+                            </td>
+                            <td data-subj="arabic">
+                                <div class="subject-line">
+                                    <span class="subj-icon-badge">
+                                        <svg class="subj-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                                        </svg>
+                                    </span><span class="subj-title">اللغة العربية والخط العربي</span>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- شريط تذييل الجدول -->
+            <div class="table-footer-bar">
+                <div class="legend-dots">
+                    <span class="legend-item"><i class="legend-dot" style="background:#0284c7;"></i> الحصة الرابعة</span>
+                    <span class="legend-item"><i class="legend-dot" style="background:#d97706;"></i> الحصة السادسة</span>
+                    <span class="legend-item"><i class="legend-dot" style="background:#10b981;"></i> المواد الأساسية والأنشطة</span>
+                </div>
+                <div>Port - Said Governorate • Prep. Education Management</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="status-toast" class="status-toast"></div>
+
+    <script>
+        let currentDay = 'none';
+        let subjectColorsEnabled = false;
+        let isDarkMode = false;
+
+        function showStatus(msg) {
+            const toast = document.getElementById('status-toast');
+            toast.textContent = msg;
+            if (msg) {
+                setTimeout(() => {
+                    if (toast.textContent === msg) toast.textContent = '';
+                }, 4000);
+            }
+        }
+
+        // تحديد يوم الاختبار باللون الأصفر الشفاف
+        function setHighlightedDay(dayIndex) {
+            currentDay = dayIndex;
+            document.querySelectorAll('.day-btn').forEach(btn => {
+                btn.classList.toggle('day-active', btn.dataset.day === dayIndex);
+            });
+            document.querySelectorAll('tbody tr[data-day-row]').forEach(row => {
+                row.classList.toggle('highlighted-day', row.dataset.dayRow === dayIndex);
+            });
+        }
+
+        // تفعيل أو إطفاء ألوان المواد
+        function toggleSubjectColors() {
+            subjectColorsEnabled = !subjectColorsEnabled;
+            document.body.classList.toggle('subject-colors-on', subjectColorsEnabled);
+            const btn = document.getElementById('toggle-colors-btn');
+            const statusSpan = document.getElementById('colors-status');
+            btn.classList.toggle('active', subjectColorsEnabled);
+            statusSpan.textContent = subjectColorsEnabled ? 'مُفعّلة' : 'مُطفأة';
+        }
+
+        // التبديل بين الوضع الداكن والفاتح
+        function toggleDarkMode() {
+            isDarkMode = !isDarkMode;
+            document.body.classList.toggle('dark-mode', isDarkMode);
+            document.getElementById('dark-icon').textContent = isDarkMode ? '☀️' : '🌙';
+            document.getElementById('dark-label').textContent = isDarkMode ? 'الوضع الفاتح' : 'الوضع الداكن';
+        }
+
+        // تغيير الثيم اللوني
+        function setTheme(themeName) {
+            document.body.setAttribute('data-theme', themeName);
+            document.querySelectorAll('.theme-dot').forEach(dot => {
+                dot.classList.toggle('active', dot.dataset.themeVal === themeName);
+            });
+        }
+
+        // بديل صورة المصمم
+        function renderFallbackAvatar() {
+            const wrapper = document.getElementById('avatar-wrapper');
+            if (wrapper) {
+                wrapper.innerHTML = `
+                    <div style="width: 38px; height: 38px; border-radius: 50%; background-color: #0284c7; color: #fff; font-weight: 800; font-size: 16px; display: flex; align-items: center; justify-content: center; border: 2px solid #bae6fd;">
+                        ع
+                    </div>
+                `;
+            }
+        }
+
+        // تجهيز الصورة الشخصية للتصدير الآمن
+        async function prepareAvatarForExport() {
+            const img = document.getElementById('designer-avatar');
+            if (!img) return;
+            try {
+                const canvas = document.createElement('canvas');
+                canvas.width = img.naturalWidth || 76;
+                canvas.height = img.naturalHeight || 76;
+                const ctx = canvas.getContext('2d');
+                ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                const dataUrl = canvas.toDataURL('image/png');
+                img.dataset.originalSrc = img.src;
+                img.src = dataUrl;
+            } catch (e) {
+                renderFallbackAvatar();
+            }
+        }
+
+        function restoreAvatarAfterExport() {
+            const img = document.getElementById('designer-avatar');
+            if (img && img.dataset.originalSrc) {
+                img.src = img.dataset.originalSrc;
+                delete img.dataset.originalSrc;
+            }
+        }
+
+        // تحويل جميع أيقونات SVG إلى صور PNG حقيقية قبل الالتقاط لضمان ظهورها 100%
+        async function replaceSvgsWithImagesBeforeCapture() {
+            const svgs = Array.from(document.querySelectorAll('#capture-area .subj-icon'));
+            const serializer = new XMLSerializer();
+            const replacements = [];
+
+            for (const svg of svgs) {
+                try {
+                    const clonedSvg = svg.cloneNode(true);
+                    clonedSvg.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+                    clonedSvg.setAttribute('width', '64');
+                    clonedSvg.setAttribute('height', '64');
+
+                    const svgString = serializer.serializeToString(clonedSvg);
+                    const base64Svg = 'data:image/svg+xml;base64,' + btoa(unescape(encodeURIComponent(svgString)));
+
+                    await new Promise((resolve) => {
+                        const imgObj = new Image();
+                        imgObj.onload = () => {
+                            const c = document.createElement('canvas');
+                            c.width = 64;
+                            c.height = 64;
+                            const ctx = c.getContext('2d');
+                            ctx.drawImage(imgObj, 0, 0, 64, 64);
+
+                            const replacementImg = document.createElement('img');
+                            replacementImg.src = c.toDataURL('image/png');
+                            replacementImg.width = 16;
+                            replacementImg.height = 16;
+                            replacementImg.style.width = '16px';
+                            replacementImg.style.height = '16px';
+                            replacementImg.style.display = 'inline-block';
+                            replacementImg.style.verticalAlign = 'middle';
+
+                            const parent = svg.parentNode;
+                            if (parent) {
+                                parent.replaceChild(replacementImg, svg);
+                                replacements.push({ parent, svg, replacementImg });
+                            }
+                            resolve();
+                        };
+                        imgObj.onerror = () => resolve();
+                        imgObj.src = base64Svg;
+                    });
+                } catch (e) {
+                    console.warn('SVG conversion fallback:', e);
+                }
+            }
+            return replacements;
+        }
+
+        function restoreSvgsAfterCapture(replacements) {
+            for (const item of replacements) {
+                if (item.parent && item.replacementImg.parentNode === item.parent) {
+                    item.parent.replaceChild(item.svg, item.replacementImg);
+                }
+            }
+        }
+
+        // التقاط الجدول بدقة عالية مع ضمان ظهور كافة الأيقونات والنصوص
+        async function captureTimetableCanvas() {
+            const target = document.getElementById('capture-area');
+            if (document.fonts && document.fonts.ready) {
+                await document.fonts.ready;
+            }
+            await prepareAvatarForExport();
+            const svgReplacements = await replaceSvgsWithImagesBeforeCapture();
+
+            await new Promise(r => setTimeout(r, 80));
+
+            const scaleQuality = 2.6;
+            const bgColor = isDarkMode ? '#0f172a' : '#ffffff';
+
+            try {
+                const canvas = await html2canvas(target, {
+                    scale: scaleQuality,
+                    backgroundColor: bgColor,
+                    useCORS: true,
+                    allowTaint: false,
+                    logging: false,
+                    onclone: (clonedDoc) => {
+                        clonedDoc.querySelectorAll('*').forEach(el => {
+                            el.style.letterSpacing = '0px';
+                        });
+                    }
+                });
+                return canvas;
+            } finally {
+                restoreSvgsAfterCapture(svgReplacements);
+                restoreAvatarAfterExport();
+            }
+        }
+
+        // تحميل صورة PNG عالية الدقة
+        async function exportAsPNG() {
+            showStatus('جاري تجهيز صورة PNG عالية الدقة...');
+            try {
+                const canvas = await captureTimetableCanvas();
+                const link = document.createElement('a');
+                link.download = 'جدول_اختبار_شهر_نوفمبر_الصف_الثاني_الإعدادي.png';
+                link.href = canvas.toDataURL('image/png', 1.0);
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                showStatus('تم تحميل صورة PNG بنجاح!');
+            } catch (err) {
+                restoreAvatarAfterExport();
+                console.error(err);
+                showStatus('تعذر إنشاء الصورة، يرجى المحاولة مرة أخرى.');
+            }
+        }
+
+        // تحميل ملف PDF مضغوط وخفيف يعمل بسلاسة على الهاتف والكمبيوتر
+        async function exportAsPDF() {
+            showStatus('جاري تجهيز ملف PDF المضغوط...');
+            try {
+                const canvas = await captureTimetableCanvas();
+                const imgData = canvas.toDataURL('image/jpeg', 0.72);
+                const { jsPDF } = window.jspdf;
+                const pdf = new jsPDF({
+                    orientation: 'landscape',
+                    unit: 'mm',
+                    format: 'a4',
+                    compress: true
+                });
+
+                const pageWidth = pdf.internal.pageSize.getWidth();
+                const pageHeight = pdf.internal.pageSize.getHeight();
+                const margin = 8;
+
+                const imgProps = pdf.getImageProperties(imgData);
+                let renderWidth = pageWidth - margin * 2;
+                let renderHeight = (imgProps.height * renderWidth) / imgProps.width;
+
+                if (renderHeight > pageHeight - margin * 2) {
+                    renderHeight = pageHeight - margin * 2;
+                    renderWidth = (imgProps.width * renderHeight) / imgProps.height;
+                }
+
+                const x = (pageWidth - renderWidth) / 2;
+                const y = (pageHeight - renderHeight) / 2;
+
+                pdf.addImage(imgData, 'JPEG', x, y, renderWidth, renderHeight, undefined, 'FAST');
+                const fileName = 'جدول_اختبار_شهر_نوفمبر_الصف_الثاني_الإعدادي.pdf';
+
+                // طريقة تحميل مزدوجة متوافقة 100% مع متصفحات الهواتف (Android / iOS) والكمبيوتر
+                const pdfBlob = pdf.output('blob');
+                const blobUrl = URL.createObjectURL(pdfBlob);
+                const downloadLink = document.createElement('a');
+                downloadLink.href = blobUrl;
+                downloadLink.download = fileName;
+                downloadLink.style.display = 'none';
+                document.body.appendChild(downloadLink);
+                downloadLink.click();
+
+                setTimeout(() => {
+                    document.body.removeChild(downloadLink);
+                    URL.revokeObjectURL(blobUrl);
+                }, 1500);
+
+                showStatus('تم بدء تحميل ملف PDF المضغوط بنجاح!');
+            } catch (err) {
+                restoreAvatarAfterExport();
+                console.error(err);
+                showStatus('تعذر إنشاء ملف PDF، يرجى المحاولة مرة أخرى.');
+            }
+        }
+    </script>
+</body>
+</html>
